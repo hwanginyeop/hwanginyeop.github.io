@@ -23,7 +23,7 @@ theme = 'PaperMod'
 
 [[menu.main]]
   identifier = 'dapier-taining-log'
-  name = '학습 기록'
+  name = '훈련 일지'
   url = '/dapier-3/training-log/'
   parent = 'dapier-3'
   weight = 1
