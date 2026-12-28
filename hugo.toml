@@ -1,0 +1,29 @@
+baseURL = 'https://hwanginyeop.github.io/'
+locale = 'ko-KR'
+defaultContentLanguage = 'ko'
+title = 'HWANG IN-YEOP'
+theme = 'PaperMod'
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  defaultTheme = 'dark'
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowBreadCrumbs = true
+
+[[menu.main]]
+  identifier = 'dapier-3'
+  name = 'DAPIER 3기'
+  url = '/dapier-3/'
+  weight = 10
+
+[[menu.main]]
+  identifier = 'dapier-taining-log'
+  name = '학습 기록'
+  url = '/dapier-3/training-log/'
+  parent = 'dapier-3'
+  weight = 1
