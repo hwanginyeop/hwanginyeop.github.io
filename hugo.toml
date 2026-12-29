@@ -1,7 +1,7 @@
 baseURL = 'https://hwanginyeop.github.io/'
 locale = 'ko-KR'
 defaultContentLanguage = 'ko'
-title = 'HWANG IN-YEOP'
+title = 'IN-YEOP HWANG'
 theme = 'PaperMod'
 
 [pagination]
@@ -22,8 +22,15 @@ theme = 'PaperMod'
   weight = 10
 
 [[menu.main]]
-  identifier = 'dapier-taining-log'
+  identifier = 'dapier-3-taining-log'
   name = '훈련 일지'
   url = '/dapier-3/training-log/'
+  parent = 'dapier-3'
+  weight = 1
+
+[[menu.main]]
+  identifier = 'dapier-3-kdc'
+  name = 'K-디지털 기초역량훈련'
+  url = '/dapier-3/kdc/'
   parent = 'dapier-3'
   weight = 1

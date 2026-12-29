@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>훈련 일지 on HWANG IN-YEOP</title>
-    <link>http://localhost:50730/dapier-3/training-log/</link>
-    <description>Recent content in 훈련 일지 on HWANG IN-YEOP</description>
+    <title>훈련 일지 on IN-YEOP HWANG</title>
+    <link>http://localhost:1313/dapier-3/training-log/</link>
+    <description>Recent content in 훈련 일지 on IN-YEOP HWANG</description>
     <generator>Hugo</generator>
     <language>ko-KR</language>
     <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:50730/dapier-3/training-log/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/dapier-3/training-log/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2일차 🎤🤖</title>
-      <link>http://localhost:50730/dapier-3/training-log/2026-12-29/</link>
+      <link>http://localhost:1313/dapier-3/training-log/2026-12-29/</link>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:50730/dapier-3/training-log/2026-12-29/</guid>
+      <guid>http://localhost:1313/dapier-3/training-log/2026-12-29/</guid>
       <description>&lt;h2 id=&#34;-피지컬-ai-산업과-자율실험실&#34;&gt;🎤 피지컬 AI 산업과 자율실험실&lt;/h2&gt;
 &lt;h3 id=&#34;1-피지컬-ai-정의&#34;&gt;1) 피지컬 AI 정의&lt;/h3&gt;
 &lt;p&gt;피지컬 AI란 인식, 판단, 행동이 물리 세계에서 닫힌 고리(Closed-loop)를 이루는 인공지능이다.&lt;/p&gt;
@@ -29,9 +29,9 @@
     </item>
     <item>
       <title>1일차 👋</title>
-      <link>http://localhost:50730/dapier-3/training-log/2026-12-28/</link>
+      <link>http://localhost:1313/dapier-3/training-log/2026-12-28/</link>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:50730/dapier-3/training-log/2026-12-28/</guid>
+      <guid>http://localhost:1313/dapier-3/training-log/2026-12-28/</guid>
       <description>&lt;h3 id=&#34;교육이-아닌-훈련이다&#34;&gt;교육이 아닌 훈련이다.&lt;/h3&gt;
 &lt;p&gt;DAPIER 3기는 K-디지털 &amp;ldquo;교육&amp;quot;이 아니라 K-디지털 &amp;ldquo;훈련&amp;quot;이다.&lt;/p&gt;
 &lt;p&gt;교육의 사전적 정의는 &amp;ldquo;지식과 기술 따위를 가르치며 인격을 길러 줌&amp;quot;이지만&lt;br&gt;
