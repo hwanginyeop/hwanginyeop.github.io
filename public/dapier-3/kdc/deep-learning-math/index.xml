@@ -13,19 +13,14 @@
       <link>http://localhost:1313/dapier-3/kdc/deep-learning-math/kdc-dlm-training-log/2026-12-30/</link>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/dapier-3/kdc/deep-learning-math/kdc-dlm-training-log/2026-12-30/</guid>
-      <description>&lt;h3 id=&#34;삼각함수는-왜-필요한가&#34;&gt;삼각함수는 왜 필요한가?&lt;/h3&gt;
+      <description>&lt;h2 id=&#34;1-삼각함수는-왜-필요한가&#34;&gt;1. 삼각함수는 왜 필요한가?&lt;/h2&gt;
 &lt;p&gt;엄청나게 큰 나무의 높이를 재야 하는 임무를 맡았다고 가정해보자.&lt;br&gt;
 물론 고등학교에서 배운 삼각함수를 이용하면 아래와 같이 간단하게 구할 수 있다.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;나무의 높이 = 나무까지의 거리 * tan(θ)&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;삼각함수는 각도에 따라 고유의 값을 가지고 있다는 것은 이미 배워서 알고 있다.&lt;br&gt;
-그런데 대체 이게 왜 가능한 것일까?&lt;/p&gt;
-&lt;h3 id=&#34;먼저-엇각의-성질부터&#34;&gt;먼저 엇각의 성질부터!&lt;/h3&gt;
-&lt;p&gt;아무리 길어도 서로 만나지 않는 두 평행선을 긋고&lt;br&gt;
-이들을 가로 지르는 비스듬한 하나의 직선을 그려보자.&lt;/p&gt;
-&lt;p&gt;먼저 비스듬한 직선과 하나의 평행선이 이루는 각도를 생각해 보자.&lt;br&gt;
-이제 하나의 평행선을 다른 평행선까지 평행 이동한다고 상상해 보자.&lt;/p&gt;</description>
+$$\text{나무의 높이}=\text{나무까지의 거리}\times\tan(\theta)$$&lt;p&gt;물론 삼각함수는 각도에 따라 고유의 값을 가지고 있다는 것은 이미 배워서 알고 있다.&lt;br&gt;
+다시 말하면 &lt;strong&gt;올려다 보는 각도($\theta$)만 같다면 나무의 높이와 거리의 비율이 항상 동일하다&lt;/strong&gt;는 것이다.&lt;/p&gt;
+&lt;p&gt;그런데 대체 왜 그럴까?&lt;/p&gt;
+&lt;p&gt;큰 나무 앞에 키가 작은 나무 한 그루를 나란히 세워두고,&lt;br&gt;
+한 지점에서 두 나무의 꼭대기를 동시에 올려다본다고 상상해 보자.&lt;/p&gt;</description>
     </item>
     <item>
       <title>1강 👋</title>
