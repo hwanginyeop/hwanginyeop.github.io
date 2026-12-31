@@ -14,6 +14,16 @@ theme = 'PaperMod'
   ShowCodeCopyButtons = true
   ShowToc = true
   ShowBreadCrumbs = true
+  math = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)'], ['$', '$']]
 
 [[menu.main]]
   identifier = 'dapier-3'

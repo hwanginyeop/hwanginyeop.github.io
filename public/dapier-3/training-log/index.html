@@ -38,6 +38,20 @@
     }
 
 </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+          {left: '$$', right: '$$', display: true},
+          {left: '$', right: '$', display: false},
+          {left: '\\(', right: '\\)', display: false},
+          {left: '\\[', right: '\\]', display: true}
+      ],
+      throwOnError : false
+    });"></script>
+
+
 </head>
 <body class="list" id="top">
     <header class="header">
@@ -104,6 +118,25 @@
 
 
 </div>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">4일차 🤖
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>교재 로보틱스를 위한 파이썬 2-03 ~ 3 4-14
+2-11 실습 진행 2-10 객체 충돌 감지 이슈 아래와 같이 충돌을 감지하여 life를 하나씩 깎고,
+life가 0이 되면 게임을 종료하는 코드를 작성했다.
+문제는 한번의 충돌이 발생해도 게임이 종료되었다.
+while running: # ... for enemy in enemies: # 두 객체 사이의 거리 계산 if distance &lt; PLAYER_RADIUS &#43; ENEMY_RADIUS: if p1.impact(): running = False # ... clock.tick(60) 플레이어와 적이 충돌합니다. impact()가 호출되어 life가 2가 됩니다. impact()가 False를 반환하므로 게임은 계속 실행됩니다. 다음 프레임에서도 두 객체가 겹쳐 있습니다. 다시 impact()가 호출되어 life가 1이 됩니다. 세 번째 프레임에도 충돌 상태이므로 다시 호출됩니다. life가 0이 되어 게임이 종료됩니다. 현재 코드는 충돌했다와 충돌하고 있다를 동일하게 취급하고 있는 것이 문제다.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-12-31T00:00:00+00:00'>2026년 12월 31일</span>&nbsp;·&nbsp;<span>2 분</span></footer>
+  <a class="entry-link" aria-label="post link to 4일차 🤖" href="http://localhost:1313/dapier-3/training-log/2026-12-31/"></a>
+</article>
 
 <article class="post-entry"> 
   <header class="entry-header">

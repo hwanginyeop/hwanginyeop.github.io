@@ -6,8 +6,72 @@
     <description>Recent content in 훈련 일지 on IN-YEOP HWANG</description>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/dapier-3/training-log/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>4일차 🤖</title>
+      <link>http://localhost:1313/dapier-3/training-log/2026-12-31/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/dapier-3/training-log/2026-12-31/</guid>
+      <description>&lt;p&gt;교재 &lt;a href=&#34;https://wikidocs.net/book/18826&#34;&gt;로보틱스를 위한 파이썬&lt;/a&gt; 2-03 ~ &lt;del&gt;3&lt;/del&gt; 4-14&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; 2-11 실습 진행&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;2-10-객체-충돌-감지-이슈&#34;&gt;2-10 객체 충돌 감지 이슈&lt;/h3&gt;
+&lt;p&gt;아래와 같이 충돌을 감지하여 life를 하나씩 깎고,&lt;br&gt;
+life가 0이 되면 게임을 종료하는 코드를 작성했다.&lt;/p&gt;
+&lt;p&gt;문제는 한번의 충돌이 발생해도 게임이 종료되었다.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;while&lt;/span&gt; running:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#75715e&#34;&gt;# ...&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; enemy &lt;span style=&#34;color:#f92672&#34;&gt;in&lt;/span&gt; enemies:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#75715e&#34;&gt;# 두 객체 사이의 거리 계산&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; distance &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; PLAYER_RADIUS &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; ENEMY_RADIUS:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; p1&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;impact():
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;                running &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;False&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#75715e&#34;&gt;# ...&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;    clock&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;tick(&lt;span style=&#34;color:#ae81ff&#34;&gt;60&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;ol&gt;
+&lt;li&gt;플레이어와 적이 충돌합니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;impact()가 호출되어 life가 2가 됩니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;impact()가 False를 반환하므로 게임은 계속 실행됩니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ol start=&#34;4&#34;&gt;
+&lt;li&gt;다음 프레임에서도 두 객체가 겹쳐 있습니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ol start=&#34;5&#34;&gt;
+&lt;li&gt;다시 impact()가 호출되어 life가 1이 됩니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ol start=&#34;6&#34;&gt;
+&lt;li&gt;세 번째 프레임에도 충돌 상태이므로 다시 호출됩니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ol start=&#34;7&#34;&gt;
+&lt;li&gt;life가 0이 되어 게임이 종료됩니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;현재 코드는 &lt;code&gt;충돌했다&lt;/code&gt;와 &lt;code&gt;충돌하고 있다&lt;/code&gt;를 동일하게 취급하고 있는 것이 문제다.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>3일차 🤖</title>
       <link>http://localhost:1313/dapier-3/training-log/2026-12-30/</link>
