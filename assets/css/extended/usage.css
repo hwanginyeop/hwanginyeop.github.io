@@ -1,0 +1,31 @@
+.usage-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+}
+
+.usage-entry + .usage-entry {
+    border-top: 1px solid var(--border);
+}
+
+.usage-entry h2 {
+    margin: 0 0 12px;
+    font-size: 1.2em;
+}
+
+.usage-entry .highlight {
+    margin: 0;
+}
+
+.usage-example {
+    overflow-x: auto;
+}
+
+@media (max-width: 680px) {
+    .usage-entry {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+}

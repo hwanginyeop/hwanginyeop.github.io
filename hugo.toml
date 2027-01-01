@@ -47,12 +47,12 @@ theme = 'PaperMod'
 
 [[menu.main]]
   identifier = "profile"
-  name = "PROFILE"
+  name = "ABOUT"
   pageRef = "/profile"
   weight = 1
 
 [[menu.main]]
-  identifier = "changelog"
-  name = "CHANGELOG"
-  pageRef = "/changelog"
+  identifier = "usage"
+  name = "USAGE"
+  pageRef = "/usage"
   weight = 20

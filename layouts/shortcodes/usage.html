@@ -1,0 +1,21 @@
+{{- $parts := split .Inner "<!-- example -->" -}}
+<section class="usage-entry">
+  <div>
+    <h2>{{ with .Get 1 }}<a href="{{ . }}">{{ $.Get 0 }}</a>{{ else }}{{ .Get 0 }}{{ end }}</h2>
+    {{/* Highlight fenced code directly so RenderString cannot execute sample shortcodes. */}}
+    {{ range $i, $part := split (index $parts 0) "```" }}
+      {{ if modBool $i 2 }}
+        {{ $.Page.RenderString (dict "display" "block") $part }}
+      {{ else }}
+        {{ $lines := split $part "\n" }}
+        {{ $lang := strings.TrimSpace (index $lines 0) | default "text" }}
+        {{ transform.Highlight (delimit (after 1 $lines) "\n") $lang }}
+      {{ end }}
+    {{ end }}
+  </div>
+  {{ with index $parts 1 }}
+  <div class="usage-example">
+    {{ . | safeHTML }}
+  </div>
+  {{ end }}
+</section>
