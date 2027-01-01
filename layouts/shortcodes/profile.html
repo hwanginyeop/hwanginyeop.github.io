@@ -1,0 +1,10 @@
+{{- $src := "https://github.com/hwanginyeop.png?size=360" -}}
+{{- with .Page.Resources.GetMatch "profile.*" -}}
+  {{- $src = .RelPermalink -}}
+{{- end -}}
+<div style="text-align: center; margin-bottom: 2rem">
+  <img src="{{ $src }}" alt="{{ .Site.Title }} 프로필 사진" width="180" height="180"
+       style="display: block; margin: 0 auto 1rem; border-radius: 50%; object-fit: cover; aspect-ratio: 1">
+  <strong>{{ .Site.Title }}</strong><br>
+  <a href="https://github.com/hwanginyeop">@hwanginyeop</a>
+</div>
