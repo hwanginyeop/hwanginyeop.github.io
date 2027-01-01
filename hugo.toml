@@ -50,3 +50,9 @@ theme = 'PaperMod'
   name = "PROFILE"
   pageRef = "/profile"
   weight = 1
+
+[[menu.main]]
+  identifier = "changelog"
+  name = "CHANGELOG"
+  pageRef = "/changelog"
+  weight = 20

@@ -1,3 +1,6 @@
+{{- with .Get "width" }}
+<div style="width: {{ int . }}px; max-width: 100%; margin-inline: auto;">
+{{- end }}
 <div class="mxgraph"
      style="max-width: 100%; border: 1px solid #ccc;"
      data-mxgraph="{{ dict
@@ -8,5 +11,8 @@
          "url" (.Get "src" | relURL)
          | jsonify }}">
 </div>
+{{- with .Get "width" }}
+</div>
+{{- end }}
 
 <script src="https://viewer.diagrams.net/js/viewer-static.min.js"></script>
