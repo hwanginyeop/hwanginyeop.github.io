@@ -27,7 +27,7 @@ theme = 'PaperMod'
 
 [[menu.main]]
   identifier = 'dapier-3'
-  name = '동국대학교 DAPIER 3기'
+  name = 'DAPIER'
   url = '/dapier-3/'
   weight = 10
 
@@ -46,7 +46,7 @@ theme = 'PaperMod'
   weight = 1
 
 [[menu.main]]
-  identifier = "about"
-  name = "About"
-  pageRef = "/about"
+  identifier = "profile"
+  name = "PROFILE"
+  pageRef = "/profile"
   weight = 1

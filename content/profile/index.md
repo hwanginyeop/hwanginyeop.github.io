@@ -1,5 +1,5 @@
 ---
-title: About
+title: "PROFILE"
 hideMeta: true
 ShowToc: false
 ShowBreadCrumbs: false
