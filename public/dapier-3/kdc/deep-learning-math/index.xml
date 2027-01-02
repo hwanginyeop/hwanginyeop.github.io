@@ -6,8 +6,52 @@
     <description>Recent content in 딥러닝 기초수학 on IN-YEOP HWANG</description>
     <generator>Hugo</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/dapier-3/kdc/deep-learning-math/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>3강 행렬곱 연산</title>
+      <link>http://localhost:1313/dapier-3/kdc/deep-learning-math/kdc-dlm-training-log/2027-01-01/</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/dapier-3/kdc/deep-learning-math/kdc-dlm-training-log/2027-01-01/</guid>
+      <description>&lt;h2 id=&#34;1-행렬의-표현과-행렬곱-계산&#34;&gt;1. 행렬의 표현과 행렬곱 계산&lt;/h2&gt;
+&lt;h3 id=&#34;-행렬-표기법&#34;&gt;① 행렬 표기법&lt;/h3&gt;
+$$
+A_{2\times3}=\begin{bmatrix}
+a_{11} &amp;amp; a_{12} &amp;amp; a_{13}\\
+a_{21} &amp;amp; a_{22} &amp;amp; a_{23}
+\end{bmatrix},
+\quad
+B_{3\times2}=\begin{bmatrix}
+b_{11} &amp;amp; b_{12}\\
+b_{21} &amp;amp; b_{22}\\
+b_{31} &amp;amp; b_{32}
+\end{bmatrix}
+$$&lt;h3 id=&#34;-팔크-도식법-falks-scheme&#34;&gt;② 팔크 도식법 (Falk&amp;rsquo;s Scheme)&lt;/h3&gt;
+$$
+\begin{array}{ccc}
+ &amp;amp; &amp;amp; B_{3\times2}\\
+ &amp;amp; &amp;amp;
+\begin{bmatrix}
+b_{11} &amp;amp; b_{12}\\
+b_{21} &amp;amp; b_{22}\\
+b_{31} &amp;amp; b_{32}
+\end{bmatrix}
+\\[8pt]
+A_{2\times3} &amp;amp;
+\begin{bmatrix}
+a_{11} &amp;amp; a_{12} &amp;amp; a_{13}\\
+a_{21} &amp;amp; a_{22} &amp;amp; a_{23}
+\end{bmatrix}
+&amp;amp;
+\begin{bmatrix}
+c_{11} &amp;amp; c_{12}\\
+c_{21} &amp;amp; c_{22}
+\end{bmatrix}
+\\
+ &amp;amp; &amp;amp; C_{2\times2}=A_{2\times3}\cdot B_{3\times2}
+\end{array}
+$$&lt;p&gt;각 원소 $c_{ij}$는 $A$의 $i$번째 행과 $B$의 $j$번째 열의 내적으로 구한다.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>2강 벡터와 내적</title>
       <link>http://localhost:1313/dapier-3/kdc/deep-learning-math/kdc-dlm-training-log/2026-12-30/</link>

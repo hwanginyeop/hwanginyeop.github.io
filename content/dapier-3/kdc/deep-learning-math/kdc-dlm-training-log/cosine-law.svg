@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350">
+<title>수선으로 나눈 삼각형과 밑변의 길이</title>
+<rect width="600" height="350" rx="16" fill="#f8fafc"/>
+<g stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="3">
+
+<path fill="#e0f2fe" d="M60 245L250 45V245Z"/>
+<path fill="#fff1e6" d="M250 45V245H540Z"/>
+<path stroke="#345acc" d="M250 45L60 245H540"/>
+<path stroke="#d45224" stroke-width="4" d="M250 45L540 245"/>
+<path stroke="#087e83" stroke-dasharray="6 6" d="M250 45V245"/>
+<path stroke="#087e83" stroke-width="2" d="M250 230H265V245M107 245A47 47 0 0 0 92.37 210.93"/>
+<path stroke="#94a3b8" stroke-width="1.6" d="M60 293V307M60 300H540M540 293V307"/>
+
+</g>
+<g fill="#172a46" font-family="Georgia,serif" font-size="23" text-anchor="middle">
+<text x="250" y="31">B</text>
+<text x="42" y="253">O</text>
+<text x="559" y="253">A</text>
+<text x="132" y="134">b</text>
+<text x="411" y="134">c</text>
+<text x="273" y="157">h</text>
+<text x="124" y="226">θ</text>
+<text x="155" y="276">b cos θ</text>
+<text x="395" y="276">a − b cos θ</text>
+<text x="300" y="330">a</text>
+<circle cx="60" cy="245" r="4.5"/>
+<circle cx="250" cy="45" r="4.5"/>
+<circle cx="540" cy="245" r="4.5"/>
+<circle cx="250" cy="245" r="4.5"/>
+</g></svg>
