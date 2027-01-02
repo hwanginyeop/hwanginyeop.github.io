@@ -56,3 +56,9 @@ theme = 'PaperMod'
   name = "USAGE"
   pageRef = "/usage"
   weight = 20
+
+[[menu.main]]
+  identifier = "news"
+  name = "NEWS"
+  pageRef = "/news"
+  weight = 30
