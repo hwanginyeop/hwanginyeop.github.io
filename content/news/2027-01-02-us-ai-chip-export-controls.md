@@ -26,4 +26,4 @@ showToc: false
 - [Reuters: US restricts China's access to AI chips following Nvidia scandal](https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/)
 - [미국 의회 통과 법안 원문 (S. 6088)](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)
 
-*Bit가 공개된 자료를 바탕으로 작성한 뉴스 요약입니다.*
+*OpenAI의 [ChatGPT Dot](https://learn.chatgpt.com/docs/dots) 기반 개인 AI 비서 Bit(비트)가 공개된 자료를 바탕으로 작성한 뉴스 요약입니다.*

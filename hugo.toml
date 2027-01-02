@@ -52,13 +52,13 @@ theme = 'PaperMod'
   weight = 1
 
 [[menu.main]]
+  identifier = "news"
+  name = "NEWS"
+  pageRef = "/news"
+  weight = 15
+
+[[menu.main]]
   identifier = "usage"
   name = "USAGE"
   pageRef = "/usage"
   weight = 20
-
-[[menu.main]]
-  identifier = "news"
-  name = "NEWS"
-  pageRef = "/news"
-  weight = 30
