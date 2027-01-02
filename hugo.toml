@@ -4,6 +4,9 @@ defaultContentLanguage = 'ko'
 title = 'IN-YEOP HWANG'
 theme = 'PaperMod'
 
+[services.googleAnalytics]
+  ID = 'G-HXH6FN9172'
+
 [pagination]
   pagerSize = 10
 
