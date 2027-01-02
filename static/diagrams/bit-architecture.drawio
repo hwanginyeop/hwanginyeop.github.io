@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0" type="device" compressed="false" pages="1">
+  <diagram id="architecture" name="01 · 협업 아키텍처">
+    <mxGraphModel dx="1480" dy="920" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1480" pageHeight="920" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Bit × 개인 블로그" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=39;fontColor=#15263B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="28" width="1400" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="01  /  협업 아키텍처     ·     사용자와 AI 비서, 연결 도구 및 배포 서비스의 관계" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=20;fontColor=#596A7E;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="42" y="87" width="1390" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="panel0" value="" style="rounded=1;arcSize=3;html=1;fillColor=#F5F8FB;strokeColor=#D9E3E9;strokeWidth=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="154" width="250" height="445" as="geometry" />
+        </mxCell>
+        <mxCell id="paneltitle0" value="01   사용자" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=19;fontColor=#203B54;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="170" width="202" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="panel1" value="" style="rounded=1;arcSize=3;html=1;fillColor=#F5F8FB;strokeColor=#D9E3E9;strokeWidth=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="314" y="154" width="416" height="445" as="geometry" />
+        </mxCell>
+        <mxCell id="paneltitle1" value="02   ChatGPT Dot" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=19;fontColor=#203B54;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="338" y="170" width="368" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="panel2" value="" style="rounded=1;arcSize=3;html=1;fillColor=#F5F8FB;strokeColor=#D9E3E9;strokeWidth=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="754" y="154" width="686" height="445" as="geometry" />
+        </mxCell>
+        <mxCell id="paneltitle2" value="03   미리보기 · GitHub 배포" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=19;fontColor=#203B54;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="778" y="170" width="638" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="panel3" value="" style="rounded=1;arcSize=3;html=1;fillColor=#F5F8FB;strokeColor=#D9E3E9;strokeWidth=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="634" width="1400" height="219" as="geometry" />
+        </mxCell>
+        <mxCell id="paneltitle3" value="04   운영 및 검증    ·    접근 권한과 개인정보 설정 유지" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=19;fontColor=#203B54;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="650" width="1352" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;블로그 운영자&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;황인엽&lt;br&gt;요청 · 검토 · 승인&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#15263B;fillColor=#F1F4F8;strokeColor=#B5C4D3;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="65" y="240" width="200" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="chat" value="&lt;div style=&quot;font-size:20px;font-weight:bold;line-height:1.2&quot;&gt;ChatGPT&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;대화 · 알림&lt;br&gt;결과 확인&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#15263B;fillColor=#F1F4F8;strokeColor=#B5C4D3;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="340" y="240" width="172" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="bit" value="&lt;div style=&quot;font-size:20px;font-weight:bold;line-height:1.2&quot;&gt;Bit (비트)&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;개인 AI 비서&lt;br&gt;판단 · 작성 · 실행&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#174765;fillColor=#E2F2FA;strokeColor=#4C91B5;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="542" y="224" width="162" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="schedule" value="&lt;div style=&quot;font-size:20px;font-weight:bold;line-height:1.2&quot;&gt;자동화&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;매시간 뉴스 확인&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#15263B;fillColor=#F0F5F8;strokeColor=#A6BBCB;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="340" y="425" width="172" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="search" value="&lt;div style=&quot;font-size:20px;font-weight:bold;line-height:1.2&quot;&gt;웹 검색&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;공식 발표 · 보도&lt;br&gt;교차 확인&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#15263B;fillColor=#F0F5F8;strokeColor=#A6BBCB;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="542" y="425" width="162" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="connector" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;GitHub 연결&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;허용된 저장소&lt;br&gt;읽기 · PR · commit&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#15263B;fillColor=#F2F7FA;strokeColor=#9CB6C9;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="780" y="230" width="182" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;GitHub Repository&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;hwanginyeop.github.io  ·  main&lt;br&gt;Markdown · Hugo 설정 · 정적 파일&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#15263B;fillColor=#F2F7FA;strokeColor=#9CB6C9;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="230" width="410" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="sites" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;ChatGPT Sites&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;비공개 미리보기&lt;br&gt;운영자 검토용&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#795016;fillColor=#FFF3DE;strokeColor=#D6B477;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="780" y="430" width="182" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="actions" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;GitHub Actions&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;Hugo + PaperMod&lt;br&gt;빌드 · 자동 배포&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#15263B;fillColor=#F2F7FA;strokeColor=#9CB6C9;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="430" width="195" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="pages" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;GitHub Pages&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;공개 블로그&lt;br&gt;NEWS · USAGE&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#174F3C;fillColor=#E6F4EB;strokeColor=#83B99A;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="430" width="190" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;Dot Cloud Computer&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;빌드 검증 · 브라우저 테스트&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#15263B;fillColor=#F0F5F8;strokeColor=#A6BBCB;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="66" y="696" width="265" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="ga" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;Google Analytics 4&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;방문자 통계 · DNT 존중&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#174F3C;fillColor=#E6F4EB;strokeColor=#83B99A;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="390" y="696" width="270" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="gsc" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;Google Search Console&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;사이트맵 제출 · 색인 확인&lt;br&gt;운영자가 직접 등록&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#795016;fillColor=#FFF3DE;strokeColor=#D6B477;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="725" y="696" width="295" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="reader" value="&lt;div style=&quot;font-size:22px;font-weight:bold;line-height:1.2&quot;&gt;블로그 방문자 / 검색엔진&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.45;margin-top:7px&quot;&gt;공개 페이지 열람 · 크롤링&lt;/div&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Noto Sans KR;fontColor=#174F3C;fillColor=#E6F4EB;strokeColor=#83B99A;strokeWidth=1.5;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="696" width="325" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#1976A6;endArrow=block;endFill=1;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;startArrow=block;startFill=1;" edge="1" parent="1" source="owner" target="chat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="elabel0" value="대화" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#1976A6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="283.0" y="261" width="42" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#1976A6;endArrow=block;endFill=1;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;startArrow=block;startFill=1;" edge="1" parent="1" source="chat" target="bit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#1976A6;endArrow=block;endFill=1;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="bit" target="connector">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#A56A16;endArrow=block;endFill=1;exitX=1.0;exitY=0.7071428571428572;entryX=0.0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="bit" target="sites">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="742" y="323" />
+              <mxPoint x="742" y="478" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="elabel3" value="시범용" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#A56A16;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="734.0" y="391" width="42" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#1976A6;endArrow=block;endFill=1;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="connector" target="repo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#1976A6;endArrow=block;endFill=1;exitX=0.5;exitY=0.0;entryX=0.2962962962962963;entryY=1.0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="schedule" target="bit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="426" y="391" />
+              <mxPoint x="590" y="391" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="elabel5" value="예약 실행" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#1976A6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="463.0" y="364" width="60" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#1976A6;endArrow=block;endFill=1;exitX=0.5;exitY=0.0;entryX=0.5;entryY=1.0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="search" target="bit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="elabel6" value="근거" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#1976A6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="634.0" y="381" width="42" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#1976A6;endArrow=block;endFill=1;exitX=0.23658536585365852;exitY=1.0;entryX=0.49743589743589745;entryY=0.0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="repo" target="actions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="elabel7" value="main push" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#1976A6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1098.0" y="379" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#087C75;endArrow=block;endFill=1;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="actions" target="pages">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#596A7E;endArrow=block;endFill=1;exitX=1.0;exitY=0.8714285714285714;entryX=0.0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="bit" target="cloud">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="719" y="346" />
+              <mxPoint x="719" y="562" />
+              <mxPoint x="52" y="562" />
+              <mxPoint x="52" y="749" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="elabel9" value="필요 시 검증" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#596A7E;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="388.0" y="536" width="84" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#087C75;endArrow=block;endFill=1;exitX=0.46153846153846156;exitY=1.0;entryX=0.5;entryY=1.0;exitPerimeter=1;entryPerimeter=1;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="reader" target="ga">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1240" y="831" />
+              <mxPoint x="525" y="831" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="elabel10" value="방문 이벤트 (브라우저)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#087C75;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="785.0" y="818" width="156" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#087C75;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.6923076923076923;entryY=0.0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="pages" target="reader">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="elabel11" value="페이지 제공" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#087C75;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1333.0" y="646" width="72" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=2;strokeColor=#A56A16;endArrow=block;endFill=1;exitX=0.15789473684210525;exitY=1.0;entryX=0.49830508474576274;entryY=0.0;exitPerimeter=1;entryPerimeter=1;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="pages" target="gsc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1250" y="610" />
+              <mxPoint x="872" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="elabel12" value="사이트맵 · 색인" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=13;fontColor=#A56A16;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1020.0" y="597" width="108" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="text0" value="실선: 주요 작업·데이터 흐름   ·   점선: 보조 검증·측정   |   Bit는 OpenAI ChatGPT Dot 기반 맞춤형 비서이며, 독립 뉴스 서비스가 아닙니다." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Noto Sans KR;fontSize=15;fontColor=#596A7E;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="47" y="862" width="1388" height="36" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>
